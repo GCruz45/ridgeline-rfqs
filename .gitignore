@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+ridgeline-quote-desk.zip
+.agent/handoffs/
+.claude/settings.local.json
+.inbox/
+*:Zone.Identifier
+sources/
+.pytest_cache/
+venv/

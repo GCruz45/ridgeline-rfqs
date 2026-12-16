@@ -1,0 +1,5 @@
+anthropic>=2.22
+openpyxl
+rapidfuzz
+python-dotenv
+pytest

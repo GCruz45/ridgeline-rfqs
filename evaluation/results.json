@@ -1,0 +1,101 @@
+{
+  "threshold": 0.8,
+  "extraction_accuracy": 1.0,
+  "match_precision": 1.0,
+  "match_recall": 1.0,
+  "additional_metrics": {
+    "fields": {
+      "quantity": {
+        "tp": 19,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "unit": {
+        "tp": 19,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "part_number": {
+        "tp": 17,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "needs_review": {
+        "tp": 3,
+        "fp": 4,
+        "fn": 0,
+        "tn": 12,
+        "precision": 0.429,
+        "recall": 1.0
+      }
+    },
+    "key_lines": 19,
+    "extra_output_lines": 0,
+    "per_rfq": {
+      "rfq_01_email": {
+        "key_lines": 5,
+        "paired": 5,
+        "missed": 0,
+        "extra": 0,
+        "qty_and_unit_correct": 5
+      },
+      "rfq_02_clearwater": {
+        "key_lines": 6,
+        "paired": 6,
+        "missed": 0,
+        "extra": 0,
+        "qty_and_unit_correct": 6
+      },
+      "rfq_03_tricounty": {
+        "key_lines": 8,
+        "paired": 8,
+        "missed": 0,
+        "extra": 0,
+        "qty_and_unit_correct": 8
+      }
+    },
+    "threshold_sweep": {
+      "0.5": {
+        "silent_errors": 0,
+        "review_rate": 0.316
+      },
+      "0.6": {
+        "silent_errors": 0,
+        "review_rate": 0.316
+      },
+      "0.7": {
+        "silent_errors": 0,
+        "review_rate": 0.368
+      },
+      "0.75": {
+        "silent_errors": 0,
+        "review_rate": 0.368
+      },
+      "0.8": {
+        "silent_errors": 0,
+        "review_rate": 0.368
+      },
+      "0.85": {
+        "silent_errors": 0,
+        "review_rate": 0.421
+      },
+      "0.9": {
+        "silent_errors": 0,
+        "review_rate": 0.421
+      },
+      "0.95": {
+        "silent_errors": 0,
+        "review_rate": 0.632
+      }
+    }
+  }
+}

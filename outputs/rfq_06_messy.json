@@ -10,7 +10,7 @@
       "unit": "BX",
       "ridgeline_part_number": "RL142504",
       "match_method": "description",
-      "confidence": 0.795,
+      "confidence": 0.777,
       "needs_review": true,
       "flags": [
         "ambiguous_unit",
@@ -22,14 +22,13 @@
       "as_written": "nitrile gloves L - a few boxes",
       "quantity": null,
       "unit": "BX",
-      "ridgeline_part_number": "RL163624",
+      "ridgeline_part_number": "RL131850",
       "match_method": "description",
-      "confidence": 0.741,
+      "confidence": 0.8,
       "needs_review": true,
       "flags": [
         "quantity_missing",
-        "unit_mismatch",
-        "low_confidence"
+        "unit_mismatch"
       ],
       "note": "requested BX, catalog sells PR"
     },
@@ -55,9 +54,11 @@
       "unit": "EA",
       "ridgeline_part_number": "RL104165",
       "match_method": "description",
-      "confidence": 0.9,
-      "needs_review": false,
-      "flags": []
+      "confidence": 0.639,
+      "needs_review": true,
+      "flags": [
+        "low_confidence"
+      ]
     },
     {
       "line": 5,
@@ -88,6 +89,7 @@
     }
   ],
   "non_item_rows": [
+    "need asap for the crusher rebuild:",
     "sent from my phone"
   ]
 }

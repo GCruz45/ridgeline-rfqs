@@ -113,3 +113,13 @@
 - user_prompt: "yes, commit but don't push yes"
 - assistant_response_summary: "Committed README.md (Production diagram + measured cost/latency), evaluation/measure.py, evaluation/cost_latency.json and the chat log; did not push. Reran check_submission.py."
 - files_affected: "none (commit only)"
+---
+- timestamp: "2026-12-16T23:44:03Z"
+- user_prompt: "okay, moving on to part 5."
+- assistant_response_summary: "Part 5 demo: ran ridgeline.pipeline on all 6 RFQs (33 lines, 14 to review), pytest 112 passed, evaluation still extraction_accuracy 1.0 and match precision/recall 1.0 on the fresh outputs. Summarized results per RFQ for the client. Demo rewrote outputs/ and evaluation/results.json; not committed, awaiting approval for final commit + push."
+- files_affected: "outputs/rfq_01_email.json, outputs/rfq_02_clearwater.json, outputs/rfq_03_tricounty.json, outputs/rfq_04_handwritten.json, outputs/rfq_05_forwarded_chain.json, outputs/rfq_06_messy.json, evaluation/results.json"
+---
+- timestamp: "2026-12-16T23:51:04Z"
+- user_prompt: "push now"
+- assistant_response_summary: "Committed the Part 5 demo outputs and evaluation/results.json, pushed main to origin (GCruz45/ridgeline-rfqs) with upstream set, then ran check_submission.py to confirm all checks pass and the zip is written."
+- files_affected: "none (commit + push)"

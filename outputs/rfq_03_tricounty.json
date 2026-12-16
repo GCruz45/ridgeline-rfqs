@@ -32,11 +32,9 @@
       "unit": "EA",
       "ridgeline_part_number": "RL172063",
       "match_method": "description",
-      "confidence": 0.691,
-      "needs_review": true,
-      "flags": [
-        "low_confidence"
-      ]
+      "confidence": 0.85,
+      "needs_review": false,
+      "flags": []
     },
     {
       "line": 4,
@@ -71,11 +69,13 @@
       "unit": "EA",
       "ridgeline_part_number": "RL107944",
       "match_method": "cross_reference",
-      "confidence": 0.8,
+      "confidence": 0.9,
       "needs_review": true,
       "flags": [
-        "unit_not_recognized"
-      ]
+        "unit_not_in_standard_list",
+        "unit_unrecognized"
+      ],
+      "note": "unit as read: PAIL"
     },
     {
       "line": 7,
@@ -84,7 +84,7 @@
       "unit": "CS",
       "ridgeline_part_number": "RL149009",
       "match_method": "cross_reference",
-      "confidence": 0.9,
+      "confidence": 0.95,
       "needs_review": false,
       "flags": []
     },
@@ -98,6 +98,7 @@
       "confidence": null,
       "needs_review": true,
       "flags": [
+        "conditional_if_available",
         "competitor_part_not_in_cross_reference",
         "no_match"
       ]

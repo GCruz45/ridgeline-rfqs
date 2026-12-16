@@ -21,11 +21,9 @@
       "unit": "EA",
       "ridgeline_part_number": "RL134671",
       "match_method": "description",
-      "confidence": 0.643,
-      "needs_review": true,
-      "flags": [
-        "low_confidence"
-      ]
+      "confidence": 0.8,
+      "needs_review": false,
+      "flags": []
     },
     {
       "line": 3,
@@ -34,11 +32,9 @@
       "unit": "BX",
       "ridgeline_part_number": "RL159429",
       "match_method": "description",
-      "confidence": 0.771,
-      "needs_review": true,
-      "flags": [
-        "low_confidence"
-      ]
+      "confidence": 0.8,
+      "needs_review": false,
+      "flags": []
     },
     {
       "line": 4,

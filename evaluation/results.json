@@ -31,10 +31,10 @@
       },
       "needs_review": {
         "tp": 3,
-        "fp": 4,
+        "fp": 3,
         "fn": 0,
-        "tn": 12,
-        "precision": 0.429,
+        "tn": 13,
+        "precision": 0.5,
         "recall": 1.0
       }
     },
@@ -74,19 +74,19 @@
       },
       "0.7": {
         "silent_errors": 0,
-        "review_rate": 0.368
+        "review_rate": 0.316
       },
       "0.75": {
         "silent_errors": 0,
-        "review_rate": 0.368
+        "review_rate": 0.316
       },
       "0.8": {
         "silent_errors": 0,
-        "review_rate": 0.368
+        "review_rate": 0.316
       },
       "0.85": {
         "silent_errors": 0,
-        "review_rate": 0.421
+        "review_rate": 0.368
       },
       "0.9": {
         "silent_errors": 0,
@@ -94,7 +94,7 @@
       },
       "0.95": {
         "silent_errors": 0,
-        "review_rate": 0.632
+        "review_rate": 0.579
       }
     }
   }

@@ -61,5 +61,9 @@
         "no_match"
       ]
     }
+  ],
+  "non_item_rows": [
+    "Need it by Friday if possible.",
+    "Can you quote the following for our Tempe shop?"
   ]
 }

@@ -83,3 +83,33 @@
 - user_prompt: "meanwhile, create a prompt for a new agent who will generate the diagram in a separate shell session. Ill give it the logging prompt beforehand."
 - assistant_response_summary: "Drafted a self-contained prompt for a second assistant session: write a Mermaid production diagram plus short bullets for the five Part 4 points (failure/new format handling, monitoring and alerts, cost and latency per RFQ, reviewer-correction feedback loop, two more weeks) into docs/production.md only; facts given (pipeline stages, claude-haiku-5-5, inference_geo us, effort low, threshold 0.8, eval results); rules: no other file edits, no commits, no secrets, no answer-key access, label cost/latency as estimates with their basis."
 - files_affected: "none"
+---
+- timestamp: "2026-12-16T23:28:13Z"
+- user_prompt: "decide: yes to both"
+- assistant_response_summary: "Kept review threshold at 0.8 (user approved). Added requirements.txt (anthropic>=2.22, openpyxl, rapidfuzz, python-dotenv, pytest); staged and checked no .env/.venv/.inbox/answer key; committed 581282d on main. check_submission.py: all PASS except README.md (five empty sections) and WARN no upstream for main (not pushed)."
+- files_affected: "requirements.txt"
+---
+- timestamp: "2026-12-16T23:29:32Z"
+- user_prompt: "yes, go ahead"
+- assistant_response_summary: "Filled README.md: Repository (github.com/GCruz45/ridgeline-rfqs from git remote), How to Run (venv, requirements, ridgeline.pipeline, evaluation.evaluate --answer-key, pytest), Approach (readers, Haiku schema extraction, code-first matching, review rule, key decision, stubs, provider claude-haiku-5-5 with inference_geo us), Evaluation (pairing, TP/FP/FN/TN definitions, results table, threshold 0.8 reasoning from sweep, growing the eval set). Production left as placeholder pending docs/production.md from the diagram session."
+- files_affected: "README.md"
+---
+- timestamp: "2026-12-16T23:30:40Z"
+- user_prompt: "did you write diagram"
+- assistant_response_summary: "Answered no: the diagram was delegated to the second session via the drafted prompt (target docs/production.md); checked whether docs/production.md exists yet and offered to write it here instead."
+- files_affected: "none"
+---
+- timestamp: "2026-12-16T23:31:40Z"
+- user_prompt: "build the diagram yourself"
+- assistant_response_summary: "Wrote README ## Production: Mermaid flowchart (inbox -> format reader -> Haiku extraction US -> code matcher with catalog and cross-reference -> rules/flags -> draft queue -> specialist approval -> existing quoting system; failures to stubs; corrections to cross-reference and eval set; monitoring) and bullets for failure/new formats, monitoring and alert triggers, cost (~$0.001/RFQ, ~$0.50/week, estimate with arithmetic) and latency (guess 5-15 s), reviewer-correction loop, two more weeks. check_submission README now PASS; only FAIL is uncommitted README.md. Not committed: awaiting approval."
+- files_affected: "README.md"
+---
+- timestamp: "2026-12-16T23:41:15Z"
+- user_prompt: "what's the data on costs and latency per request, on average. Give a p95 under your suggestion"
+- assistant_response_summary: "No measured data existed (README figures were estimates). Wrote evaluation/measure.py (wraps messages.create to capture usage and wall time per extraction call; pricing $0.10/$0.50 per MTok x1.1 US; writes evaluation/cost_latency.json; does not touch outputs/). Ran 3 rounds x 6 RFQs = 18 calls: latency mean 4.88 s, p50 4.83, p95 8.19, max 8.93; cost mean $0.000913, p95 $0.001421, ~$0.37 per 400 RFQs; tokens mean 2464 in / 1168 out; inference_geo us on every call. Replaced README cost/latency estimates with these measurements."
+- files_affected: "evaluation/measure.py, evaluation/cost_latency.json, README.md"
+---
+- timestamp: "2026-12-16T23:42:33Z"
+- user_prompt: "yes, commit but don't push yes"
+- assistant_response_summary: "Committed README.md (Production diagram + measured cost/latency), evaluation/measure.py, evaluation/cost_latency.json and the chat log; did not push. Reran check_submission.py."
+- files_affected: "none (commit only)"

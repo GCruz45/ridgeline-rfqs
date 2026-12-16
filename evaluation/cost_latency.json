@@ -1,0 +1,187 @@
+{
+  "summary": {
+    "calls": 18,
+    "model": "claude-haiku-5-5",
+    "effort": "low",
+    "inference_geo": "us",
+    "latency_s": {
+      "mean": 4.88,
+      "p50": 4.83,
+      "p95": 8.19,
+      "max": 8.93
+    },
+    "cost_usd": {
+      "mean": 0.000913,
+      "p95": 0.001421,
+      "per_400_rfqs": 0.37
+    },
+    "tokens_mean": {
+      "input": 2464,
+      "output": 1168
+    }
+  },
+  "calls": [
+    {
+      "rfq": "rfq_01_email",
+      "round": 0,
+      "seconds": 3.13,
+      "input_tokens": 2116,
+      "output_tokens": 491,
+      "cost_usd": 0.000503,
+      "inference_geo": "us"
+    },
+    {
+      "rfq": "rfq_02_clearwater",
+      "round": 0,
+      "seconds": 5.31,
+      "input_tokens": 3876,
+      "output_tokens": 1303,
+      "cost_usd": 0.001143,
+      "inference_geo": "us"
+    },
+    {
+      "rfq": "rfq_03_tricounty",
+      "round": 0,
+      "seconds": 8.93,
+      "input_tokens": 2270,
+      "output_tokens": 2222,
+      "cost_usd": 0.001472,
+      "inference_geo": "us"
+    },
+    {
+      "rfq": "rfq_04_handwritten",
+      "round": 0,
+      "seconds": 6.42,
+      "input_tokens": 2151,
+      "output_tokens": 1513,
+      "cost_usd": 0.001069,
+      "inference_geo": "us"
+    },
+    {
+      "rfq": "rfq_05_forwarded_chain",
+      "round": 0,
+      "seconds": 3.82,
+      "input_tokens": 2296,
+      "output_tokens": 863,
+      "cost_usd": 0.000727,
+      "inference_geo": "us"
+    },
+    {
+      "rfq": "rfq_06_messy",
+      "round": 0,
+      "seconds": 6.41,
+      "input_tokens": 2072,
+      "output_tokens": 1517,
+      "cost_usd": 0.001062,
+      "inference_geo": "us"
+    },
+    {
+      "rfq": "rfq_01_email",
+      "round": 1,
+      "seconds": 2.02,
+      "input_tokens": 2116,
+      "output_tokens": 486,
+      "cost_usd": 0.0005,
+      "inference_geo": "us"
+    },
+    {
+      "rfq": "rfq_02_clearwater",
+      "round": 1,
+      "seconds": 5.07,
+      "input_tokens": 3876,
+      "output_tokens": 1348,
+      "cost_usd": 0.001168,
+      "inference_geo": "us"
+    },
+    {
+      "rfq": "rfq_03_tricounty",
+      "round": 1,
+      "seconds": 8.14,
+      "input_tokens": 2270,
+      "output_tokens": 1909,
+      "cost_usd": 0.0013,
+      "inference_geo": "us"
+    },
+    {
+      "rfq": "rfq_04_handwritten",
+      "round": 1,
+      "seconds": 4.79,
+      "input_tokens": 2151,
+      "output_tokens": 1156,
+      "cost_usd": 0.000872,
+      "inference_geo": "us"
+    },
+    {
+      "rfq": "rfq_05_forwarded_chain",
+      "round": 1,
+      "seconds": 3.98,
+      "input_tokens": 2296,
+      "output_tokens": 954,
+      "cost_usd": 0.000777,
+      "inference_geo": "us"
+    },
+    {
+      "rfq": "rfq_06_messy",
+      "round": 1,
+      "seconds": 2.48,
+      "input_tokens": 2072,
+      "output_tokens": 610,
+      "cost_usd": 0.000563,
+      "inference_geo": "us"
+    },
+    {
+      "rfq": "rfq_01_email",
+      "round": 2,
+      "seconds": 2.09,
+      "input_tokens": 2116,
+      "output_tokens": 480,
+      "cost_usd": 0.000497,
+      "inference_geo": "us"
+    },
+    {
+      "rfq": "rfq_02_clearwater",
+      "round": 2,
+      "seconds": 5.26,
+      "input_tokens": 3876,
+      "output_tokens": 1229,
+      "cost_usd": 0.001102,
+      "inference_geo": "us"
+    },
+    {
+      "rfq": "rfq_03_tricounty",
+      "round": 2,
+      "seconds": 8.19,
+      "input_tokens": 2270,
+      "output_tokens": 2130,
+      "cost_usd": 0.001421,
+      "inference_geo": "us"
+    },
+    {
+      "rfq": "rfq_04_handwritten",
+      "round": 2,
+      "seconds": 4.88,
+      "input_tokens": 2151,
+      "output_tokens": 1243,
+      "cost_usd": 0.00092,
+      "inference_geo": "us"
+    },
+    {
+      "rfq": "rfq_05_forwarded_chain",
+      "round": 2,
+      "seconds": 4.53,
+      "input_tokens": 2296,
+      "output_tokens": 979,
+      "cost_usd": 0.000791,
+      "inference_geo": "us"
+    },
+    {
+      "rfq": "rfq_06_messy",
+      "round": 2,
+      "seconds": 2.43,
+      "input_tokens": 2072,
+      "output_tokens": 593,
+      "cost_usd": 0.000554,
+      "inference_geo": "us"
+    }
+  ]
+}
